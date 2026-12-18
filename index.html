@@ -7,18 +7,19 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DG Ai">
 <meta property="og:locale" content="he_IL">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://drorrosh-hue.github.io/dgai-card/">
-<meta property="og:title" content="כרטיס ביקור דיגיטלי · דרור גל AI">
-<meta property="og:description" content="סרטוני AI קולנועיים לעסקים">
-<meta property="og:image" content="https://drorrosh-hue.github.io/dgai-card/og-image.jpg">
+<meta property="og:title" content="כרטיס ביקור דיגיטלי · Digital Business Card — Dror Gal AI">
+<meta property="og:description" content="סרטוני AI קולנועיים לעסקים · Cinematic AI videos for businesses">
+<meta property="og:image" content="https://drorrosh-hue.github.io/dgai-card/og-image-both.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="כרטיס ביקור דיגיטלי · דרור גל AI">
+<meta property="og:image:alt" content="כרטיס ביקור דיגיטלי · Digital Business Card — Dror Gal AI">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="כרטיס ביקור דיגיטלי · דרור גל AI">
-<meta name="twitter:description" content="סרטוני AI קולנועיים לעסקים">
-<meta name="twitter:image" content="https://drorrosh-hue.github.io/dgai-card/og-image.jpg">
+<meta name="twitter:title" content="כרטיס ביקור דיגיטלי · Digital Business Card — Dror Gal AI">
+<meta name="twitter:description" content="סרטוני AI קולנועיים לעסקים · Cinematic AI videos for businesses">
+<meta name="twitter:image" content="https://drorrosh-hue.github.io/dgai-card/og-image-both.jpg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon-v3.png">
 <link rel="icon" href="icon-v3-192.png">
@@ -136,11 +137,11 @@ body.en .talk .row{direction:ltr}
   document.body.classList.toggle('en',en);
   document.title=en?'Dror Gal · DG Ai · Digital Business Card':'דרור גל · DG Ai · כרטיס ביקור דיגיטלי';
   btn.textContent=en?'עב':'EN';
-  try{localStorage.setItem('dgLang',en?'en':'he')}catch(e){}
+  
  }
  window.__dgEn=function(){return en};
- btn.onclick=function(){en=!en;apply()};
- try{if(localStorage.getItem('dgLang')==='en'){en=true}}catch(e){}
+ btn.onclick=function(){en=!en;apply();try{localStorage.setItem('dgLang2',en?'en':'he')}catch(e){}};
+ try{var s=localStorage.getItem('dgLang2');if(s){en=(s==='en')}else{var L=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||'he'];en=!L.some(function(l){return /^(he|iw)/i.test(l)})}}catch(e){}
  apply();
 })();
 </script>
