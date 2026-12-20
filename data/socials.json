@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:46Z",
+  "updated": "2026-12-20T17:41Z",
   "instagram": {
     "handle": "@drorgal.ai",
     "followers": 13108,
@@ -13,23 +13,23 @@
   "latest": [
     {
       "platform": "instagram",
+      "id": "18158487055539784",
+      "title": "הנגנים בבית הכנסת הגדול 🎻🕯️",
+      "url": "https://www.instagram.com/reel/DhLSJB7T9kw/",
+      "date": "2026-12-20T16:01:37.000Z",
+      "likes": 96,
+      "comments": 14,
+      "thumb": "assets/posts/in-18158487055539784.jpg"
+    },
+    {
+      "platform": "instagram",
       "id": "18214884208316736",
       "title": "הגמדות הקוסמטיקאיות 💉✨",
       "url": "https://www.instagram.com/reel/DhKpDxkhrsO/",
       "date": "2026-12-20T10:02:30.000Z",
-      "likes": 4,
+      "likes": 6,
       "comments": 0,
       "thumb": "assets/posts/in-18214884208316736.jpg"
-    },
-    {
-      "platform": "tiktok",
-      "id": "7721324277462486292",
-      "title": "",
-      "url": "https://www.tiktok.com/@drorgal.ai/video/7721324277462486292?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-      "date": "2026-12-20T10:01:50.000Z",
-      "likes": 0,
-      "comments": 0,
-      "thumb": "assets/posts/ti-7721324277462486292.jpg"
     },
     {
       "platform": "instagram",
@@ -42,14 +42,14 @@
       "thumb": "assets/posts/in-18099040286271635.jpg"
     },
     {
-      "platform": "tiktok",
-      "id": "7721046595160198452",
-      "title": "",
-      "url": "https://www.tiktok.com/@drorgal.ai/video/7721046595160198452?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-      "date": "2026-12-19T16:04:06.000Z",
-      "likes": 2,
-      "comments": 0,
-      "thumb": "assets/posts/ti-7721046595160198452.jpg"
+      "platform": "instagram",
+      "id": "18060803942812895",
+      "title": "ערב שישי, כל המשפחה 🕯📺",
+      "url": "https://www.instagram.com/reel/DhFYfZrPYPq/",
+      "date": "2026-12-18T09:01:43.000Z",
+      "likes": 77,
+      "comments": 7,
+      "thumb": "assets/posts/in-18060803942812895.jpg"
     }
   ],
   "top": [
@@ -59,8 +59,8 @@
       "title": "🎧 הדי-ג׳יי בתמנע",
       "url": "https://www.instagram.com/reel/DhF0WjMTvch/",
       "date": "2026-12-18T13:05:54.000Z",
-      "likes": 3241,
-      "comments": 178,
+      "likes": 3279,
+      "comments": 180,
       "thumb": "assets/posts/top-17983826990915452.jpg"
     },
     {
@@ -69,8 +69,8 @@
       "title": "הדי-ג׳יי במצודת נמרוד בשלג 🎧❄️",
       "url": "https://www.instagram.com/reel/Dgzynwmhm51/",
       "date": "2026-12-11T13:03:42.000Z",
-      "likes": 2743,
-      "comments": 188,
+      "likes": 2758,
+      "comments": 189,
       "thumb": "assets/posts/top-18112087511341341.jpg"
     },
     {
@@ -79,7 +79,7 @@
       "title": "שמונה אורות · חנוכה 🕯🎻",
       "url": "https://www.instagram.com/reel/Dgu9eEjzQBf/",
       "date": "2026-12-09T16:02:14.000Z",
-      "likes": 2705,
+      "likes": 2709,
       "comments": 97,
       "thumb": "assets/posts/top-18140921746633949.jpg"
     }

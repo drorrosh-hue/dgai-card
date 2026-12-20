@@ -89,12 +89,13 @@ h1,h2,h3,p{margin:0}
 .sub-h{font-size:20px;margin-block:36px 16px}
 .glass{background:var(--glass);border:1px solid var(--edge);border-radius:var(--r);backdrop-filter:blur(10px)}
 
-.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.stat{display:flex;align-items:center;gap:20px;padding:28px;transition:border-color .2s,transform .2s}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stat{display:flex;align-items:center;gap:16px;padding:24px;transition:border-color .2s,transform .2s}
 .stat:hover{border-color:var(--star);transform:translateY(-2px)}
 .stat-ic{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(124,92,255,.25);color:var(--star);font-weight:800}
 .stat > div{flex:1;display:flex;flex-direction:column}
 .num{font-size:40px;font-weight:800;line-height:1.1}
+.num-sm{font-size:30px;line-height:1.35}
 .lbl{color:var(--mute);font-size:16px}
 .stat em{font-style:normal;color:var(--star);font-weight:700;font-size:15px}
 
