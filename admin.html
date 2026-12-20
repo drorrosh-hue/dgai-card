@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ניהול | דרור גל AI Studio</title>
+<link rel="icon" href="assets/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div class="cosmos" aria-hidden="true"><i class="glow g1"></i><i class="glow g3"></i></div>
+
+<main class="login wrap" id="login">
+  <div class="glass login-card">
+    <img src="assets/portrait.png" alt="" width="72" height="72">
+    <h1>כניסה לניהול</h1>
+    <p class="muted">נשלח אליך קישור כניסה למייל. אין סיסמה.</p>
+    <form id="loginForm" novalidate>
+      <label class="field"><span>מייל</span><input type="text" name="email" autocomplete="email" inputmode="email" required></label>
+      <button class="btn btn-grad wide" type="submit" id="loginBtn">שלחו לי קישור</button>
+      <p class="form-msg" id="loginMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</main>
+
+<div class="adm" id="adm" hidden>
+  <aside class="side glass">
+    <div class="brand"><img src="assets/portrait.png" alt="" width="40" height="40"><span>לוח ניהול</span></div>
+    <nav id="filters">
+      <button data-f="all" class="on">כל ההזמנות</button>
+      <button data-f="new">חדשות</button>
+      <button data-f="storyboard_review">סטוריבורד לאישור</button>
+      <button data-f="in_production">בהפקה</button>
+      <button data-f="video_review">סרטון לאישור</button>
+      <button data-f="delivered">נמסרו</button>
+      <button data-f="cancelled">בוטלו</button>
+    </nav>
+    <button class="btn btn-ghost sm" id="logout" type="button">יציאה</button>
+  </aside>
+
+  <section class="main">
+    <header class="top">
+      <h1>שלום דרור</h1>
+      <button class="btn btn-ghost sm" id="refresh" type="button">רענון</button>
+    </header>
+    <div class="stats" id="stats"></div>
+    <p class="form-msg" id="admMsg" role="status" aria-live="polite"></p>
+    <div class="table glass" id="table"></div>
+  </section>
+
+  <aside class="detail glass" id="detail" aria-live="polite">
+    <p class="muted" id="detailEmpty">בחרו הזמנה מהרשימה.</p>
+  </aside>
+</div>
+
+<script src="js/vendor/supabase.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

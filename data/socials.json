@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-20T15:46Z",
+  "instagram": {
+    "handle": "@drorgal.ai",
+    "followers": 13108,
+    "url": "https://www.instagram.com/drorgal.ai/"
+  },
+  "tiktok": {
+    "handle": "@drorgal.ai",
+    "followers": 4367,
+    "url": "https://www.tiktok.com/@drorgal.ai"
+  },
+  "latest": [
+    {
+      "platform": "instagram",
+      "id": "18214884208316736",
+      "title": "הגמדות הקוסמטיקאיות 💉✨",
+      "url": "https://www.instagram.com/reel/DhKpDxkhrsO/",
+      "date": "2026-12-20T10:02:30.000Z",
+      "likes": 4,
+      "comments": 0,
+      "thumb": "assets/posts/in-18214884208316736.jpg"
+    },
+    {
+      "platform": "tiktok",
+      "id": "7721324277462486292",
+      "title": "",
+      "url": "https://www.tiktok.com/@drorgal.ai/video/7721324277462486292?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+      "date": "2026-12-20T10:01:50.000Z",
+      "likes": 0,
+      "comments": 0,
+      "thumb": "assets/posts/ti-7721324277462486292.jpg"
+    },
+    {
+      "platform": "instagram",
+      "id": "18099040286271635",
+      "title": "שני אוהבים מכפרים יריבים 🌾",
+      "url": "https://www.instagram.com/reel/DhItuxLhXFq/",
+      "date": "2026-12-19T16:06:58.000Z",
+      "likes": 8,
+      "comments": 0,
+      "thumb": "assets/posts/in-18099040286271635.jpg"
+    },
+    {
+      "platform": "tiktok",
+      "id": "7721046595160198452",
+      "title": "",
+      "url": "https://www.tiktok.com/@drorgal.ai/video/7721046595160198452?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+      "date": "2026-12-19T16:04:06.000Z",
+      "likes": 2,
+      "comments": 0,
+      "thumb": "assets/posts/ti-7721046595160198452.jpg"
+    }
+  ],
+  "top": [
+    {
+      "platform": "instagram",
+      "id": "17983826990915452",
+      "title": "🎧 הדי-ג׳יי בתמנע",
+      "url": "https://www.instagram.com/reel/DhF0WjMTvch/",
+      "date": "2026-12-18T13:05:54.000Z",
+      "likes": 3241,
+      "comments": 178,
+      "thumb": "assets/posts/top-17983826990915452.jpg"
+    },
+    {
+      "platform": "instagram",
+      "id": "18112087511341341",
+      "title": "הדי-ג׳יי במצודת נמרוד בשלג 🎧❄️",
+      "url": "https://www.instagram.com/reel/Dgzynwmhm51/",
+      "date": "2026-12-11T13:03:42.000Z",
+      "likes": 2743,
+      "comments": 188,
+      "thumb": "assets/posts/top-18112087511341341.jpg"
+    },
+    {
+      "platform": "instagram",
+      "id": "18140921746633949",
+      "title": "שמונה אורות · חנוכה 🕯🎻",
+      "url": "https://www.instagram.com/reel/Dgu9eEjzQBf/",
+      "date": "2026-12-09T16:02:14.000Z",
+      "likes": 2705,
+      "comments": 97,
+      "thumb": "assets/posts/top-18140921746633949.jpg"
+    }
+  ]
+}
