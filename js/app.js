@@ -64,27 +64,24 @@
     if (p.thumb) { var im = new Image(); im.src = p.thumb; im.alt = ""; im.loading = "lazy"; a.appendChild(im); }
     return a;
   }
+  function fillTop(id, list, metric, plat) {
+    var box = $("#" + id); box.textContent = "";
+    (list || []).forEach(function (p) {
+      var a = tile(p, "tile");
+      a.appendChild(el("span", "met", metric === "views" ? "▶ " + fmt(p.views) + " " + t("views") : "♥ " + fmt(p.likes)));
+      a.appendChild(el("span", "t", p.title || plat));
+      box.appendChild(a);
+    });
+  }
   function renderSocial() {
     if (!social) return;
-    var ig = social.instagram.followers, tt = social.tiktok.followers;
-    ["igCount", "igCountHero"].forEach(function (id) { $("#" + id).textContent = fmt(ig); });
-    ["ttCount", "ttCountHero"].forEach(function (id) { $("#" + id).textContent = fmt(tt); });
-    $("#igCard").href = safeUrl(social.instagram.url); $("#ttCard").href = safeUrl(social.tiktok.url);
-    var tiles = $("#latestTiles"); tiles.textContent = "";
-    (social.latest || []).forEach(function (p) {
-      var a = tile(p, "tile");
-      a.appendChild(el("span", "plat", p.platform === "instagram" ? t("ig") : t("tt")));
-      if (p.title) a.appendChild(el("span", "t", p.title));
-      if (p.likes) a.appendChild(el("span", "likes", "♥ " + fmt(p.likes)));
-      tiles.appendChild(a);
-    });
-    var works = $("#worksGrid"); works.textContent = "";
-    (social.top || []).forEach(function (p) {
-      var a = tile(p, "work"); var cap = el("span", "cap");
-      cap.appendChild(el("b", null, p.title || "")); cap.appendChild(el("small", null, "♥ " + fmt(p.likes) + " · " + t("ig")));
-      a.appendChild(cap); works.appendChild(a);
-    });
-    var top = (social.top || [])[0];
+    var ig = social.instagram, tt = social.tiktok, yt = social.youtube || {};
+    ["igCount", "igCountHero"].forEach(function (id) { $("#" + id).textContent = fmt(ig.followers); });
+    ["ttCount", "ttCountHero"].forEach(function (id) { $("#" + id).textContent = fmt(tt.followers); });
+    $("#igCard").href = safeUrl(ig.url); $("#ttCard").href = safeUrl(tt.url); if (yt.url) $("#ytCard").href = safeUrl(yt.url);
+    if (yt.subscribers_text) $("#ytCount").textContent = yt.subscribers_text.replace(/\s*subscribers?/i, "");
+    fillTop("igTop", ig.top, "likes", t("ig")); fillTop("ttTop", tt.top, "likes", t("tt")); fillTop("ytTop", yt.top, "views", "YouTube");
+    var top = (ig.top || [])[0];
     if (top) {
       $("#heroCard").href = safeUrl(top.url);
       if (top.thumb) $("#heroCard img").src = top.thumb;

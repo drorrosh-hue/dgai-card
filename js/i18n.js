@@ -11,9 +11,9 @@ window.I18N = {
     btnWa: "דברו איתי בוואטסאפ", btnMail: "שלחו מייל",
     ig: "אינסטגרם", tt: "טיקטוק", liveLbl: "נתונים חיים מהרשתות",
     heroCap: "הדי-ג׳יי בתמנע", heroTag: "קונצרט",
-    liveT: "מהרשתות שלי", liveS: "מתעדכן אוטומטית מהאינסטגרם ומהטיקטוק",
+    liveT: "מהרשתות שלי", liveS: "הסרטונים שהכי הצליחו בכל רשת, מתעדכן אוטומטית",
     followers: "עוקבים", follow: "לעקוב", ytLbl: "ערוץ היוטיוב", subscribe: "להירשם", latest: "הסרטונים האחרונים",
-    updated: "עודכן", likes: "לייקים",
+    updated: "עודכן", likes: "לייקים", views: "צפיות",
     worksT: "עבודות נבחרות", worksS: "הסרטונים שהכי אהבו ברשתות",
     servT: "מה אני עושה",
     services: [
@@ -79,9 +79,9 @@ window.I18N = {
     btnWa: "Message me on WhatsApp", btnMail: "Send an email",
     ig: "Instagram", tt: "TikTok", liveLbl: "Live numbers from my channels",
     heroCap: "The DJ in Timna", heroTag: "Concert",
-    liveT: "From my channels", liveS: "Updates automatically from Instagram and TikTok",
+    liveT: "From my channels", liveS: "The top-performing videos on each network, updated automatically",
     followers: "followers", follow: "Follow", ytLbl: "YouTube channel", subscribe: "Subscribe", latest: "Latest videos",
-    updated: "Updated", likes: "likes",
+    updated: "Updated", likes: "likes", views: "views",
     worksT: "Selected work", worksS: "The videos people loved most on social",
     servT: "What I do",
     services: [

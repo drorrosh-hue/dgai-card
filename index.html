@@ -33,7 +33,7 @@
       <span data-i18n="brand">דרור גל AI Studio</span>
     </a>
     <nav class="links" aria-label="main">
-      <a href="#works" data-i18n="nWork">עבודות</a>
+      <a href="#live" data-i18n="nWork">עבודות</a>
       <a href="#services" data-i18n="nServ">שירותים</a>
       <a href="#how" data-i18n="nHow">איך זה עובד</a>
       <a href="#order" data-i18n="nOrder">הזמנה</a>
@@ -64,7 +64,7 @@
     </div>
   </div>
   <a class="hero-card" id="heroCard" href="https://www.instagram.com/reel/DhF0WjMTvch/" target="_blank" rel="noopener">
-    <img src="assets/posts/top-17983826990915452.jpg" alt="" loading="eager">
+    <img alt="" loading="eager">
     <span class="play" aria-hidden="true"></span>
     <span class="hero-cap"><b data-i18n="heroCap">הדי-ג׳יי בתמנע</b><small data-i18n="heroTag">קונצרט</small></span>
   </a>
@@ -72,33 +72,35 @@
 
 <section class="band" id="live">
   <div class="wrap">
-    <div class="sec-head"><h2 data-i18n="liveT">מהרשתות שלי</h2><p data-i18n="liveS">מתעדכן אוטומטית מהאינסטגרם ומהטיקטוק</p></div>
-    <div class="stat-grid">
-      <a class="stat glass" id="igCard" href="https://www.instagram.com/drorgal.ai/" target="_blank" rel="noopener">
-        <span class="stat-ic">IG</span>
-        <div><b class="num" id="igCount">13.1K</b><span class="lbl"><span data-i18n="followers">עוקבים</span> · <span data-i18n="ig">אינסטגרם</span></span><em>@drorgal.ai</em></div>
-        <span class="btn btn-ghost sm" data-i18n="follow">לעקוב</span>
-      </a>
-      <a class="stat glass" id="ttCard" href="https://www.tiktok.com/@drorgal.ai" target="_blank" rel="noopener">
-        <span class="stat-ic">TT</span>
-        <div><b class="num" id="ttCount">4.4K</b><span class="lbl"><span data-i18n="followers">עוקבים</span> · <span data-i18n="tt">טיקטוק</span></span><em>@drorgal.ai</em></div>
-        <span class="btn btn-ghost sm" data-i18n="follow">לעקוב</span>
-      </a>
-      <a class="stat glass" id="ytCard" href="https://www.youtube.com/@drorgal-ai" target="_blank" rel="noopener">
-        <span class="stat-ic">YT</span>
-        <div><b class="num num-sm">YouTube</b><span class="lbl" data-i18n="ytLbl">ערוץ היוטיוב</span><em>@drorgal-ai</em></div>
-        <span class="btn btn-ghost sm" data-i18n="subscribe">להירשם</span>
-      </a>
+    <div class="sec-head"><h2 data-i18n="liveT">מהרשתות שלי</h2><p data-i18n="liveS">הסרטונים שהכי הצליחו בכל רשת, מתעדכן אוטומטית</p></div>
+    <div class="channels">
+      <div class="chan" id="chanIg">
+        <a class="stat glass" id="igCard" href="https://www.instagram.com/drorgal.ai/" target="_blank" rel="noopener">
+          <span class="stat-ic">IG</span>
+          <div><b class="num" id="igCount">13.1K</b><span class="lbl"><span data-i18n="followers">עוקבים</span> · <span data-i18n="ig">אינסטגרם</span></span><em>@drorgal.ai</em></div>
+          <span class="btn btn-ghost sm" data-i18n="follow">לעקוב</span>
+        </a>
+        <div class="tiles2" id="igTop"></div>
+      </div>
+      <div class="chan" id="chanTt">
+        <a class="stat glass" id="ttCard" href="https://www.tiktok.com/@drorgal.ai" target="_blank" rel="noopener">
+          <span class="stat-ic">TT</span>
+          <div><b class="num" id="ttCount">4.4K</b><span class="lbl"><span data-i18n="followers">עוקבים</span> · <span data-i18n="tt">טיקטוק</span></span><em>@drorgal.ai</em></div>
+          <span class="btn btn-ghost sm" data-i18n="follow">לעקוב</span>
+        </a>
+        <div class="tiles2" id="ttTop"></div>
+      </div>
+      <div class="chan" id="chanYt">
+        <a class="stat glass" id="ytCard" href="https://www.youtube.com/@drorgal-ai" target="_blank" rel="noopener">
+          <span class="stat-ic">YT</span>
+          <div><b class="num num-sm" id="ytCount">YouTube</b><span class="lbl" data-i18n="ytLbl">ערוץ היוטיוב</span><em>@drorgal-ai</em></div>
+          <span class="btn btn-ghost sm" data-i18n="subscribe">להירשם</span>
+        </a>
+        <div class="tiles2" id="ytTop"></div>
+      </div>
     </div>
-    <h3 class="sub-h" data-i18n="latest">הסרטונים האחרונים</h3>
-    <div class="tiles" id="latestTiles"></div>
     <small class="muted" id="updatedAt"></small>
   </div>
-</section>
-
-<section class="wrap block" id="works">
-  <div class="sec-head"><h2 data-i18n="worksT">עבודות נבחרות</h2><p data-i18n="worksS">כל סרטון נוצר במיוחד לעסק או לסיפור שלו</p></div>
-  <div class="works" id="worksGrid"></div>
 </section>
 
 <section class="band" id="services">

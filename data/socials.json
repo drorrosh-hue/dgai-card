@@ -1,87 +1,125 @@
 {
-  "updated": "2026-12-20T17:41Z",
+  "updated": "2026-12-20T17:45Z",
   "instagram": {
     "handle": "@drorgal.ai",
     "followers": 13108,
-    "url": "https://www.instagram.com/drorgal.ai/"
+    "url": "https://www.instagram.com/drorgal.ai/",
+    "top": [
+      {
+        "id": "17983826990915452",
+        "title": "🎧 הדי-ג׳יי בתמנע",
+        "url": "https://www.instagram.com/reel/DhF0WjMTvch/",
+        "date": "2026-12-18T13:05:54.000Z",
+        "likes": 3281,
+        "comments": 180,
+        "thumb": "assets/posts/in-17983826990915452.jpg"
+      },
+      {
+        "id": "18112087511341341",
+        "title": "הדי-ג׳יי במצודת נמרוד בשלג 🎧❄️",
+        "url": "https://www.instagram.com/reel/Dgzynwmhm51/",
+        "date": "2026-12-11T13:03:42.000Z",
+        "likes": 2759,
+        "comments": 189,
+        "thumb": "assets/posts/in-18112087511341341.jpg"
+      },
+      {
+        "id": "18140921746633949",
+        "title": "שמונה אורות · חנוכה 🕯🎻",
+        "url": "https://www.instagram.com/reel/Dgu9eEjzQBf/",
+        "date": "2026-12-09T16:02:14.000Z",
+        "likes": 2709,
+        "comments": 97,
+        "thumb": "assets/posts/in-18140921746633949.jpg"
+      },
+      {
+        "id": "18476804530140317",
+        "title": "הנגנים בבריכת הסולטן 🎻🌅",
+        "url": "https://www.instagram.com/reel/Dg4nX9vz9Zy/",
+        "date": "2026-12-13T10:01:37.000Z",
+        "likes": 1682,
+        "comments": 133,
+        "thumb": "assets/posts/in-18476804530140317.jpg"
+      }
+    ]
   },
   "tiktok": {
     "handle": "@drorgal.ai",
     "followers": 4367,
-    "url": "https://www.tiktok.com/@drorgal.ai"
+    "url": "https://www.tiktok.com/@drorgal.ai",
+    "top": [
+      {
+        "id": "7717334904966483207",
+        "title": "שמונה אורות · חנוכה 🕯🎻",
+        "url": "https://www.tiktok.com/@drorgal.ai/video/7717334904966483207?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "date": "2026-12-09T16:00:47.000Z",
+        "likes": 232,
+        "comments": 14,
+        "thumb": "assets/posts/ti-7717334904966483207.jpg"
+      },
+      {
+        "id": "7719562000992374024",
+        "title": "",
+        "url": "https://www.tiktok.com/@drorgal.ai/video/7719562000992374024?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "date": "2026-12-15T16:00:56.000Z",
+        "likes": 151,
+        "comments": 12,
+        "thumb": "assets/posts/ti-7719562000992374024.jpg"
+      },
+      {
+        "id": "7718031574805073172",
+        "title": "הדי-ג׳יי במצודת נמרוד בשלג 🎧❄️",
+        "url": "https://www.tiktok.com/@drorgal.ai/video/7718031574805073172?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "date": "2026-12-11T13:01:57.000Z",
+        "likes": 144,
+        "comments": 9,
+        "thumb": "assets/posts/ti-7718031574805073172.jpg"
+      },
+      {
+        "id": "7718726470847483144",
+        "title": "",
+        "url": "https://www.tiktok.com/@drorgal.ai/video/7718726470847483144?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "date": "2026-12-13T10:00:45.000Z",
+        "likes": 96,
+        "comments": 11,
+        "thumb": "assets/posts/ti-7718726470847483144.jpg"
+      }
+    ]
   },
-  "latest": [
-    {
-      "platform": "instagram",
-      "id": "18158487055539784",
-      "title": "הנגנים בבית הכנסת הגדול 🎻🕯️",
-      "url": "https://www.instagram.com/reel/DhLSJB7T9kw/",
-      "date": "2026-12-20T16:01:37.000Z",
-      "likes": 96,
-      "comments": 14,
-      "thumb": "assets/posts/in-18158487055539784.jpg"
-    },
-    {
-      "platform": "instagram",
-      "id": "18214884208316736",
-      "title": "הגמדות הקוסמטיקאיות 💉✨",
-      "url": "https://www.instagram.com/reel/DhKpDxkhrsO/",
-      "date": "2026-12-20T10:02:30.000Z",
-      "likes": 6,
-      "comments": 0,
-      "thumb": "assets/posts/in-18214884208316736.jpg"
-    },
-    {
-      "platform": "instagram",
-      "id": "18099040286271635",
-      "title": "שני אוהבים מכפרים יריבים 🌾",
-      "url": "https://www.instagram.com/reel/DhItuxLhXFq/",
-      "date": "2026-12-19T16:06:58.000Z",
-      "likes": 8,
-      "comments": 0,
-      "thumb": "assets/posts/in-18099040286271635.jpg"
-    },
-    {
-      "platform": "instagram",
-      "id": "18060803942812895",
-      "title": "ערב שישי, כל המשפחה 🕯📺",
-      "url": "https://www.instagram.com/reel/DhFYfZrPYPq/",
-      "date": "2026-12-18T09:01:43.000Z",
-      "likes": 77,
-      "comments": 7,
-      "thumb": "assets/posts/in-18060803942812895.jpg"
-    }
-  ],
-  "top": [
-    {
-      "platform": "instagram",
-      "id": "17983826990915452",
-      "title": "🎧 הדי-ג׳יי בתמנע",
-      "url": "https://www.instagram.com/reel/DhF0WjMTvch/",
-      "date": "2026-12-18T13:05:54.000Z",
-      "likes": 3279,
-      "comments": 180,
-      "thumb": "assets/posts/top-17983826990915452.jpg"
-    },
-    {
-      "platform": "instagram",
-      "id": "18112087511341341",
-      "title": "הדי-ג׳יי במצודת נמרוד בשלג 🎧❄️",
-      "url": "https://www.instagram.com/reel/Dgzynwmhm51/",
-      "date": "2026-12-11T13:03:42.000Z",
-      "likes": 2758,
-      "comments": 189,
-      "thumb": "assets/posts/top-18112087511341341.jpg"
-    },
-    {
-      "platform": "instagram",
-      "id": "18140921746633949",
-      "title": "שמונה אורות · חנוכה 🕯🎻",
-      "url": "https://www.instagram.com/reel/Dgu9eEjzQBf/",
-      "date": "2026-12-09T16:02:14.000Z",
-      "likes": 2709,
-      "comments": 97,
-      "thumb": "assets/posts/top-18140921746633949.jpg"
-    }
-  ]
+  "youtube": {
+    "handle": "@drorgal-ai",
+    "url": "https://www.youtube.com/@drorgal-ai",
+    "subscribers_text": null,
+    "videos_seen": 48,
+    "top": [
+      {
+        "id": "dsTCfPalhZk",
+        "title": "הנגנים בבריכת הסולטן 🎻🌅",
+        "views": 894,
+        "url": "https://www.youtube.com/shorts/dsTCfPalhZk",
+        "thumb": "assets/posts/yt-dsTCfPalhZk.jpg"
+      },
+      {
+        "id": "7oON-dMXs9A",
+        "title": "שירת הלויים · חנוכת חומת ירושלים 🎻🧱",
+        "views": 846,
+        "url": "https://www.youtube.com/shorts/7oON-dMXs9A",
+        "thumb": "assets/posts/yt-7oON-dMXs9A.jpg"
+      },
+      {
+        "id": "OYGYbcOIxBU",
+        "title": "שמונה אורות · חנוכה 🕯🎻",
+        "views": 691,
+        "url": "https://www.youtube.com/shorts/OYGYbcOIxBU",
+        "thumb": "assets/posts/yt-OYGYbcOIxBU.jpg"
+      },
+      {
+        "id": "aRl3OOcITDw",
+        "title": "צעדו לתוך… עיר דוד 🏛️🌅",
+        "views": 646,
+        "url": "https://www.youtube.com/shorts/aRl3OOcITDw",
+        "thumb": "assets/posts/yt-aRl3OOcITDw.jpg"
+      }
+    ]
+  }
 }
