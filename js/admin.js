@@ -5,7 +5,7 @@
   var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   var STATUS = { "new": "חדשה", storyboard_review: "סטוריבורד לאישור", in_production: "בהפקה", video_review: "סרטון לאישור", delivered: "נמסרה", cancelled: "בוטלה" };
   var sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_KEY, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
-  var orders = [], filter = "all", selected = null;
+  var orders = [], contacts = [], filter = "all", selected = null;
   function msg(n, t, k) { n.textContent = t || ""; n.className = "form-msg" + (k ? " " + k : ""); }
   function fmtDate(s) { return new Date(s).toLocaleString("he-IL", { dateStyle: "short", timeStyle: "short" }); }
 
@@ -44,7 +44,14 @@
     sb.from("orders").select("*, order_files(id)").order("created_at", { ascending: false }).then(function (r) {
       if (r.error) return msg(m, "שגיאה בטעינה: " + r.error.message, "err");
       msg(m, ""); orders = r.data || []; renderStats(); renderTable();
-      if (selected) { var s = orders.filter(function (o) { return o.id === selected; })[0]; if (s) renderDetail(s); }
+      if (selected && filter !== "messages") { var s = orders.filter(function (o) { return o.id === selected; })[0]; if (s) renderDetail(s); }
+    });
+    sb.from("contact_messages").select("*").order("created_at", { ascending: false }).then(function (r) {
+      if (r.error) return msg(m, "שגיאה בטעינת הודעות: " + r.error.message, "err");
+      contacts = r.data || [];
+      var n = contacts.filter(function (c) { return c.status === "new"; }).length;
+      $("#msgBadge").textContent = n ? "(" + n + ")" : "";
+      if (filter === "messages") { renderTable(); if (selected) { var c = contacts.filter(function (x) { return x.id === selected; })[0]; if (c) renderContactDetail(c); } }
     });
   }
   function renderStats() {
@@ -55,7 +62,54 @@
     var box = $("#stats"); box.textContent = "";
     data.forEach(function (d) { var s = el("div", "statc"); s.appendChild(el("b", null, String(d[1]))); s.appendChild(el("span", null, d[0])); box.appendChild(s); });
   }
+  function renderContactTable() {
+    var box = $("#table"); box.textContent = "";
+    var head = el("div", "row head"); ["תאריך", "שם", "יצירת קשר", "סטטוס", ""].forEach(function (h, i) { head.appendChild(el("span", i === 2 ? "hide-m" : null, h)); });
+    box.appendChild(head);
+    if (!contacts.length) box.appendChild(el("p", "muted", "אין הודעות להצגה."));
+    contacts.forEach(function (c) {
+      var r = el("button", "row" + (c.id === selected ? " sel" : "")); r.type = "button";
+      r.appendChild(el("span", null, fmtDate(c.created_at))); r.appendChild(el("span", null, c.first_name + " " + c.last_name));
+      r.appendChild(el("span", "hide-m", c.phone || c.email || ""));
+      var st = el("span"); st.appendChild(el("span", "chip-s s-" + (c.status === "new" ? "new" : "delivered"), c.status === "new" ? "חדשה" : "טופלה")); r.appendChild(st);
+      r.appendChild(el("span"));
+      r.addEventListener("click", function () { selected = c.id; renderTable(); renderContactDetail(c); });
+      box.appendChild(r);
+    });
+  }
+  function renderContactDetail(c) {
+    var box = $("#detail"); box.textContent = "";
+    box.appendChild(el("h2", null, "הודעה מ" + c.first_name + " " + c.last_name));
+    box.appendChild(kv("טלפון", c.phone)); box.appendChild(kv("מייל", c.email));
+    box.appendChild(kv("הודעה", c.message)); box.appendChild(kv("התקבלה", fmtDate(c.created_at)));
+    var notes = el("textarea"); notes.rows = 3; notes.placeholder = "הערות פנימיות"; notes.value = c.admin_notes || "";
+    box.appendChild(el("small", "muted", "הערות (רק אתה רואה)")); box.appendChild(notes);
+    var m = el("p", "form-msg"); m.setAttribute("role", "status");
+    function upd(patch, done) {
+      sb.from("contact_messages").update(patch).eq("id", c.id).then(function (r) {
+        if (r.error) return msg(m, "שגיאה: " + r.error.message, "err");
+        msg(m, done, "ok"); load();
+      });
+    }
+    var save = el("button", "btn btn-gold", "שמירת הערה"); save.type = "button";
+    save.addEventListener("click", function () { upd({ admin_notes: notes.value }, "נשמר."); });
+    var tog = el("button", "btn btn-ghost", c.status === "new" ? "סימון כטופלה" : "החזרה לחדשה"); tog.type = "button";
+    tog.addEventListener("click", function () { upd({ status: c.status === "new" ? "handled" : "new", admin_notes: notes.value }, "עודכן."); });
+    box.appendChild(save); box.appendChild(tog); box.appendChild(m);
+    if (c.phone) { var w = waLink(c.phone); if (w) { var a = el("a", "btn btn-grad", "פתיחת שיחה בוואטסאפ"); a.href = w; a.target = "_blank"; a.rel = "noopener"; box.appendChild(a); } }
+    if (c.email) { var b = el("a", "btn btn-grad", "מענה במייל"); b.href = "mailto:" + encodeURIComponent(c.email); box.appendChild(b); }
+    var del = el("button", "btn btn-ghost danger", "מחיקת ההודעה"); del.type = "button";
+    del.addEventListener("click", function () {
+      if (!confirm("למחוק לצמיתות את ההודעה מ" + c.first_name + "? אי אפשר לשחזר.")) return;
+      sb.from("contact_messages").delete().eq("id", c.id).then(function (d) {
+        if (d.error) return msg(m, "שגיאה: " + d.error.message, "err");
+        selected = null; box.textContent = ""; box.appendChild(el("p", "muted", "ההודעה נמחקה.")); load();
+      });
+    });
+    box.appendChild(del);
+  }
   function renderTable() {
+    if (filter === "messages") return renderContactTable();
     var box = $("#table"); box.textContent = "";
     var head = el("div", "row head"); ["#", "לקוח", "עסק / בקשה", "סטטוס", "קבצים"].forEach(function (h, i) { head.appendChild(el("span", i === 2 ? "hide-m" : null, h)); });
     box.appendChild(head);
@@ -139,7 +193,8 @@
   }
   $("#filters").addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
-    filter = b.getAttribute("data-f");
+    filter = b.getAttribute("data-f"); selected = null;
+    if (filter === "messages") { $("#detail").textContent = ""; $("#detail").appendChild(el("p", "muted", "בחרו הודעה מהרשימה.")); }
     Array.prototype.forEach.call(document.querySelectorAll("#filters button"), function (x) { x.classList.toggle("on", x === b); });
     renderTable();
   });

@@ -66,6 +66,12 @@ window.I18N = {
     errNoOrder: "לא נמצאה הזמנה עם הפרטים האלה. בדקו את המספר ואת הטלפון או המייל.",
     errTries: "יותר מדי ניסיונות. נסו שוב בעוד שעה.",
     errTrack: "לא הצלחנו לבדוק עכשיו. נסו שוב בעוד רגע.",
+    nContact: "יצירת קשר", cT: "יצירת קשר", cS: "השאירו הודעה ואחזור אליכם.",
+    cWa: "דברו איתי בוואטסאפ", cWaS: "תשובה מהירה בצ'אט", cMail: "שלחו מייל", cMailS: "להודעה מפורטת",
+    cFirst: "שם פרטי", cLast: "שם משפחה", cPhone: "טלפון", cEmail: "מייל", cNote: "טלפון או מייל: לפחות אחד חובה", cMsg: "הודעה",
+    cConsent: "מאשר/ת ליצור איתי קשר ולשמור את הפרטים לצורך מענה לפנייה", cSend: "שלחו הודעה",
+    cOkT: "ההודעה נשלחה!", cOkS: "תודה, אחזור אליכם בהקדם.",
+    errCName: "נא למלא שם פרטי ושם משפחה", errCReach: "נא למלא טלפון או מייל", errCEmail: "כתובת המייל לא תקינה", errCPhone: "מספר הטלפון לא תקין", errCMsg: "נא לכתוב הודעה",
     errNoLib: "השירות לא נטען. רעננו את הדף ונסו שוב."
   },
   en: {
@@ -134,6 +140,12 @@ window.I18N = {
     errNoOrder: "No order found with these details. Check the number and the phone or email.",
     errTries: "Too many attempts. Please try again in an hour.",
     errTrack: "We couldn't check right now. Please try again in a moment.",
+    nContact: "Contact", cT: "Contact", cS: "Leave a message and I'll get back to you.",
+    cWa: "Chat on WhatsApp", cWaS: "A quick reply in chat", cMail: "Send an email", cMailS: "For a detailed message",
+    cFirst: "First name", cLast: "Last name", cPhone: "Phone", cEmail: "Email", cNote: "Phone or email: at least one is required", cMsg: "Message",
+    cConsent: "I agree to be contacted and for my details to be stored to answer this message", cSend: "Send message",
+    cOkT: "Message sent!", cOkS: "Thank you, I'll get back to you soon.",
+    errCName: "Please enter your first and last name", errCReach: "Please enter a phone or an email", errCEmail: "The email address isn't valid", errCPhone: "The phone number isn't valid", errCMsg: "Please write a message",
     errNoLib: "The service didn't load. Refresh the page and try again."
   }
 };

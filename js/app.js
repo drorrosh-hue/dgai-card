@@ -21,8 +21,8 @@
   function contactLinks() {
     var wa = "https://wa.me/" + C.WHATSAPP + "?text=" + encodeURIComponent(t("waMsg"));
     var mail = "mailto:" + C.EMAIL + "?subject=" + encodeURIComponent(t("mailSubject")) + "&body=" + encodeURIComponent(t("mailBody"));
-    ["heroWa", "ctaWa"].forEach(function (id) { var a = $("#" + id); if (a) a.href = wa; });
-    ["heroMail", "ctaMail"].forEach(function (id) { var a = $("#" + id); if (a) a.href = mail; });
+    ["heroWa", "ctaWa", "cardWa"].forEach(function (id) { var a = $("#" + id); if (a) a.href = wa; });
+    ["heroMail", "ctaMail", "cardMail"].forEach(function (id) { var a = $("#" + id); if (a) a.href = mail; });
   }
 
   function applyLang() {
@@ -195,6 +195,33 @@
     tl.appendChild(cs);
   }
   function renderTimelineLang() { if (lastTrack && !$("#timeline").hidden) renderTimeline(lastTrack); }
+  function initContact() {
+    var form = $("#contactForm"); if (!form) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var f = e.target, m = $("#cMsgOut"), btn = $("#cSubmit");
+      if (f.website.value) return; // honeypot
+      var first = f.first.value.trim(), last = f.last.value.trim(), phone = f.phone.value.trim(), email = f.email.value.trim(), message = f.message.value.trim();
+      if (!first || !last) return msg(m, t("errCName"), "err");
+      if (!phone && !email) return msg(m, t("errCReach"), "err");
+      if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return msg(m, t("errCEmail"), "err");
+      if (phone && (phone.replace(/\D/g, "").length < 7 || !/^[+\d\s\-()]+$/.test(phone))) return msg(m, t("errCPhone"), "err");
+      if (message.length < 2) return msg(m, t("errCMsg"), "err");
+      if (!f.consent.checked) return msg(m, t("errConsent"), "err");
+      var c = client(); if (!c) return msg(m, t("errNoLib"), "err");
+      btn.disabled = true; btn.textContent = t("sending"); msg(m, "");
+      c.rpc("submit_contact", { p_first: first, p_last: last, p_phone: phone, p_email: email, p_message: message, p_consent: true })
+        .then(function (r) {
+          if (r.error) throw r.error;
+          f.hidden = true; $("#cSuccess").hidden = false; f.reset();
+        })
+        .catch(function (err) {
+          btn.disabled = false; btn.textContent = t("cSend");
+          msg(m, /busy/.test((err && err.message) || "") ? t("errBusy") : t("errSend"), "err");
+        });
+    });
+  }
+
   function initTrack() {
     $("#trackForm").addEventListener("submit", function (e) {
       e.preventDefault();
@@ -218,5 +245,5 @@
     try { localStorage.setItem("dgLang", lang); } catch (e) {}
     applyLang();
   });
-  initOrder(); initTrack(); applyLang(); loadSocial();
+  initOrder(); initContact(); initTrack(); applyLang(); loadSocial();
 })();

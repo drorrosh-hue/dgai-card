@@ -38,6 +38,7 @@
       <a href="#how" data-i18n="nHow">איך זה עובד</a>
       <a href="#order" data-i18n="nOrder">הזמנה</a>
       <a href="#about" data-i18n="nAbout">אודות</a>
+      <a href="#contact" data-i18n="nContact">יצירת קשר</a>
     </nav>
     <div class="nav-actions">
       <button class="lang" id="langBtn" type="button" aria-label="Language">EN</button>
@@ -173,6 +174,41 @@
   <div class="wrap about glass">
     <img src="assets/portrait.png" alt="" width="120" height="120">
     <div><h2 data-i18n="aboutT">שלום, אני דרור</h2><p data-i18n="about">אני יוצר סרטוני AI לעסקים ולסיפורים, מהרעיון הראשון ועד הפרסום.</p></div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap order-grid">
+    <div class="order-info">
+      <div class="sec-head"><h2 data-i18n="cT">יצירת קשר</h2><p data-i18n="cS">השאירו הודעה ואחזור אליכם.</p></div>
+      <div class="chan-cards">
+        <a class="glass chan-card" id="cardWa" target="_blank" rel="noopener"><b data-i18n="cWa">דברו איתי בוואטסאפ</b><small data-i18n="cWaS">תשובה מהירה בצ'אט</small></a>
+        <a class="glass chan-card" id="cardMail"><b data-i18n="cMail">שלחו מייל</b><small data-i18n="cMailS">להודעה מפורטת</small></a>
+      </div>
+    </div>
+    <div class="order-card glass">
+      <form id="contactForm" novalidate>
+        <div class="row2">
+          <label class="field"><span data-i18n="cFirst">שם פרטי</span><input name="first" type="text" autocomplete="given-name" maxlength="80" required></label>
+          <label class="field"><span data-i18n="cLast">שם משפחה</span><input name="last" type="text" autocomplete="family-name" maxlength="80" required></label>
+        </div>
+        <div class="row2">
+          <label class="field"><span data-i18n="cPhone">טלפון</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30"></label>
+          <label class="field"><span data-i18n="cEmail">מייל</span><input name="email" type="email" autocomplete="email" inputmode="email" maxlength="160"></label>
+        </div>
+        <p class="note" data-i18n="cNote">טלפון או מייל: לפחות אחד חובה</p>
+        <label class="field"><span data-i18n="cMsg">הודעה</span><textarea name="message" rows="4" maxlength="2000" required></textarea></label>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="check"><input type="checkbox" name="consent"><span><span data-i18n="cConsent">מאשר/ת ליצור איתי קשר ולשמור את הפרטים לצורך מענה לפנייה</span> · <a href="privacy.html" data-i18n="privacyLink">מדיניות פרטיות</a></span></label>
+        <button class="btn btn-gold wide" type="submit" id="cSubmit" data-i18n="cSend">שלחו הודעה</button>
+        <p class="form-msg" id="cMsgOut" role="status" aria-live="polite"></p>
+      </form>
+      <div class="success" id="cSuccess" hidden>
+        <div class="success-ic">✓</div>
+        <h3 data-i18n="cOkT">ההודעה נשלחה!</h3>
+        <p class="muted" data-i18n="cOkS">תודה, אחזור אליכם בהקדם.</p>
+      </div>
+    </div>
   </div>
 </section>
 
